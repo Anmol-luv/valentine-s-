@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Valentine ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- PASSWORD PAGE -->
+<div id="passwordPage">
+  <h1>💖 Hey My Love 💖</h1>
+  <p>Enter the secret password</p>
+
+  <input type="password" id="password" placeholder="Password">
+  <br><br>
+
+  <button onclick="checkPassword()">Enter</button>
+  <p id="error"></p>
+</div>
+
+<!-- AFTER PASSWORD -->
+<div id="mainContent" style="display:none">
+  <h2>😏 Just One Warning</h2>
+  <p id="loveText"></p>
+
+  <h2>💍 Will you be my Valentine?</h2>
+  <button onclick="sayYes()">YES ❤️</button>
+  <button onmouseover="moveNo(this)">NO 💔</button>
+</div>
+
+<!-- LAST PAGE -->
+<div id="celebration" style="display:none">
+  <h1>🎉 YAY! I LOVE YOU ❤️</h1>
+  <p class="byline">BY – <span>ANMOL AGARWAL</span></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
